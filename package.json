@@ -1,0 +1,47 @@
+{
+  "name": "@williamyangcn/pi-btw",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Claude Code-style /btw side questions for pi — now supporting both Terminal TUI and Desktop GUI modal dialogs.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-skill",
+    "btw",
+    "gui",
+    "tui",
+    "claude-code"
+  ],
+  "license": "Apache-2.0",
+  "author": "William Yang (adapted from Lance)",
+  "homepage": "https://github.com/williamyangcn/pi-btw#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/williamyangcn/pi-btw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/williamyangcn/pi-btw/issues"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "README_zh.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/btw.ts"
+    ]
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^0.84.1",
+    "@earendil-works/pi-coding-agent": "^0.84.1",
+    "@earendil-works/pi-tui": "^0.84.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "^0.84.1",
+    "@earendil-works/pi-coding-agent": "^0.84.1",
+    "@earendil-works/pi-tui": "^0.84.1"
+  }
+}
