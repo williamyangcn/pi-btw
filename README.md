@@ -13,7 +13,9 @@ English | [简体中文](README_zh.md)
 
 [SKILL.md](SKILL.md) also works as an instruction-only skill. It answers a quick, read-only question using the context available in that chat. In a local Pi checkout, run `pi --skill ./SKILL.md`, then invoke `/skill:pi-btw-side-questions`.
 
-The standalone skill does not install the extension, open an overlay, or copy context from a different session. For the native `/btw` overlay or desktop dialog, use the Pi extension described below.
+The standalone skill does not install the extension, open an overlay, or copy context from a different session. On Agensi, use it in a normal chat without any Pi setup. For the native `/btw` overlay or compatible desktop dialog, [install the Pi extension separately](#-installation). See [Pi usage and keyboard shortcuts](references/native-pi/README.md) for the two native modes.
+
+The marketplace ZIP is separate from the native Pi package. To build it from a committed revision, run `python3 tools/package_agensi.py /path/to/pi-btw-agensi.zip`. It includes `SKILL.md` at the root plus attribution and non-executable native source for reference only.
 
 ---
 

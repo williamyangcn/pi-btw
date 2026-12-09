@@ -13,7 +13,9 @@
 
 [SKILL.md](SKILL.md) 也能作为独立的指令 Skill 使用。它根据当前对话可用的上下文回答简短问题，只读，不改代码。在本地 Pi 中可运行 `pi --skill ./SKILL.md`，再输入 `/skill:pi-btw-side-questions`。
 
-独立 Skill 不安装扩展、不打开浮窗，也不会自动读取另一个会话。要使用原生 `/btw` 终端浮层或桌面弹窗，请使用下文的 Pi 扩展。
+独立 Skill 不安装扩展、不打开浮窗，也不会自动读取另一个会话。在 Agensi 可直接在普通对话中侧问，无需安装 Pi。如需原生 `/btw` 终端浮层或兼容客户端的桌面弹窗，请按下文单独安装 Pi 扩展；[原生用法](references/native-pi/README.md)列有终端快捷键。
+
+市场版 ZIP 与原生 Pi 扩展分开。从已提交版本打包可运行 `python3 tools/package_agensi.py /path/to/pi-btw-agensi.zip`。ZIP 根目录是 `SKILL.md`，同时附许可证、署名和只供审阅的原生代码文本，不会加载原生扩展。
 
 ---
 
