@@ -9,6 +9,14 @@
 
 ---
 
+## 独立侧问 Skill
+
+[SKILL.md](SKILL.md) 也能作为独立的指令 Skill 使用。它根据当前对话可用的上下文回答简短问题，只读，不改代码。在本地 Pi 中可运行 `pi --skill ./SKILL.md`，再输入 `/skill:pi-btw-side-questions`。
+
+独立 Skill 不安装扩展、不打开浮窗，也不会自动读取另一个会话。要使用原生 `/btw` 终端浮层或桌面弹窗，请使用下文的 Pi 扩展。
+
+---
+
 ## 📌 项目出处与致谢
 
 本项目是基于 [Lance (`@lanlance/pi-btw`)](https://github.com/L2ncE/pi-btw) 的开源项目 `pi-btw` 进行的二次改造与增强版本。

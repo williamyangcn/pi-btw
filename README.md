@@ -9,6 +9,14 @@ English | [简体中文](README_zh.md)
 
 ---
 
+## Standalone side-question skill
+
+[SKILL.md](SKILL.md) also works as an instruction-only skill. It answers a quick, read-only question using the context available in that chat. In a local Pi checkout, run `pi --skill ./SKILL.md`, then invoke `/skill:pi-btw-side-questions`.
+
+The standalone skill does not install the extension, open an overlay, or copy context from a different session. For the native `/btw` overlay or desktop dialog, use the Pi extension described below.
+
+---
+
 ## 📌 Attribution & Origin
 
 This project is an open-source enhancement and fork adapted from the original [pi-btw by Lance (`@lanlance/pi-btw`)](https://github.com/L2ncE/pi-btw). 
